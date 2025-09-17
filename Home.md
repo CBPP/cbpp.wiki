@@ -4,23 +4,16 @@ Welcome to the cbpp wiki!
 ## Apt sources for #!++ 13
 
 ```
-/etc/apt/sources.list.d/cbpp.sources
+deb https://packages.crunchbangplusplus.org/trixie trixie main
 
-Types: deb
-URIs: https://packages.crunchbangplusplus.org/trixie/
-Suites: trixie
-Components: main 
-Signed-By: /etc/apt/trusted.gpg.d/cbpp13.key.asc 
+deb http://deb.debian.org/debian/ trixie main contrib non-free non-free-firmware
+deb-src http://deb.debian.org/debian/ trixie main contrib non-free non-free-firmware
 
-/etc/apt/sources.list.d/debian.sources
+deb http://security.debian.org/debian-security trixie-security main contrib non-free non-free-firmware
+deb-src http://security.debian.org/debian-security trixie-security main contrib non-free non-free-firmware
 
-# Modernized from /etc/apt/sources.list
-Types: deb deb-src
-URIs: http://deb.debian.org/debian/
-Suites: trixie trixie-update trixie-security
-Components: main non-free contrib 
-Signed-By: /usr/share/keyrings/debian-archive-keyring.gpg
-
+deb http://deb.debian.org/debian/ trixie-updates main contrib non-free non-free-firmware
+deb-src http://deb.debian.org/debian/ trixie-updates main contrib non-free non-free-firmware
 ```
 
 #!++ apt key
